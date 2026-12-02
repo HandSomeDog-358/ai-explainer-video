@@ -4,6 +4,7 @@
 
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 [![Node](https://img.shields.io/badge/node-%E2%89%A518-brightgreen.svg)](#环境要求)
+[![Release](https://img.shields.io/github/v/release/HandSomeDog-358/ai-explainer-video?label=release)](https://github.com/HandSomeDog-358/ai-explainer-video/releases/latest)
 [![PRs welcome](https://img.shields.io/badge/PRs-welcome-orange.svg)](CONTRIBUTING.md)
 
 一个 Agent Skill，也是一套可以直接跑的 Remotion 工程骨架。给一个 AI 工具、一个开源项目、一个 Agent 能力或一个技术概念，产出：**一条 1080p 成片 + 横竖两版封面 + 发布文案**。
@@ -64,6 +65,8 @@ Built on [Remotion](https://remotion.dev) · [edge-tts](https://github.com/rany2
 ---
 
 ## 安装
+
+> 不想用 git？直接下载 [最新 Release](https://github.com/HandSomeDog-358/ai-explainer-video/releases/latest) 里的 `ai-explainer-video.zip`，解压后放进 skills 目录即可。
 
 ### 方式 A：作为 Agent Skill 使用（推荐）
 
