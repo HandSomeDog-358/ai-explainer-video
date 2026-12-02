@@ -24,7 +24,7 @@
 ## 提交 PR
 
 ```bash
-git clone https://github.com/<owner>/ai-explainer-video.git
+git clone https://github.com/HandSomeDog-358/ai-explainer-video.git
 cd ai-explainer-video
 git checkout -b fix/mix-checker-breath-gap
 ```

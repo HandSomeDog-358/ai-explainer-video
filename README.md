@@ -71,11 +71,11 @@ Built on [Remotion](https://remotion.dev) · [edge-tts](https://github.com/rany2
 
 ```bash
 # WorkBuddy（用户级 / 项目级二选一）
-git clone https://github.com/<owner>/ai-explainer-video.git ~/.workbuddy/skills/ai-explainer-video
-git clone https://github.com/<owner>/ai-explainer-video.git <your-project>/.workbuddy/skills/ai-explainer-video
+git clone https://github.com/HandSomeDog-358/ai-explainer-video.git ~/.workbuddy/skills/ai-explainer-video
+git clone https://github.com/HandSomeDog-358/ai-explainer-video.git <your-project>/.workbuddy/skills/ai-explainer-video
 
 # Claude Code 等兼容 SKILL.md 的宿主
-git clone https://github.com/<owner>/ai-explainer-video.git ~/.claude/skills/ai-explainer-video
+git clone https://github.com/HandSomeDog-358/ai-explainer-video.git ~/.claude/skills/ai-explainer-video
 ```
 
 然后检查一次依赖（node / ffmpeg / python / edge-tts）：
