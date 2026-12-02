@@ -1,0 +1,34 @@
+# 依赖与构建产物
+node_modules/
+.remotion/
+out/
+
+# 成片与打包产物（发布走 GitHub Release，不进仓库）
+*.mp4
+*.mov
+dist/
+*.zip
+
+# 每期生成的配音与时间轴（脚手架内的示例时间轴需保留）
+public/audio/vo/*.mp3
+public/audio/sfx/*.mp3
+src/vo-timing.json
+!assets/scaffold/src/vo-timing.json
+
+# 环境变量与密钥
+.env
+.env.*
+!.env.example
+*.pem
+
+# 系统与编辑器
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/
+*.swp
+
+# 日志
+*.log
+npm-debug.log*
